@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="index-style.css"> 
+     
+    
+</head>
+<body>
+<header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="https://i.ibb.co/ynMKm8nN/LOGO-ORI-02-01.png" alt="Iqra Academy Logo"> Iqra Academy
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-us.html" class="active">About Us</a></li>
+                    <li><a href="program.html">Our Programs</a></li>
+                    <li><a href="admission-form.html">Admissions</a></li>
+                    <li><a href="media.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    
+<body>
+    
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Iqra Academy: Where Learning Illuminates the Path</h1>
+                <p>Nurturing minds from Class V to XII with a blend of modern and moral education.</p>
+                <a href="#registration" class="btn btn-primary">Start Registration</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-us welcome-section">
+            <div class="container">
+                <h2>Welcome to Iqra Academy!</h2>
+                <p class="subtitle">At Iqra, we are committed to providing holistic education that fosters intellectual growth, ethical grounding, and leadership skills in every student.</p>
+                <div class="welcome-content">
+                    <div class="welcome-text">
+                        <h3>Our Philosophy</h3>
+                        <p>We believe in nurturing tomorrow's leaders by focusing on academic excellence supported by strong moral values. Our curriculum is designed to encourage critical thinking, creativity, and a lifelong passion for knowledge. Join a community where your child's potential is fully realized.</p>
+                        <ul>
+                            <li><i class="fas fa-graduation-cap"></i> CBSE/State Board Affiliated Curriculum</li>
+                            <li><i class="fas fa-chalkboard-teacher"></i> Highly Qualified & Dedicated Faculty</li>
+                            <li><i class="fas fa-book-open"></i> Comprehensive Islamic and Moral Studies</li>
+                        </ul>
+                        <a href="#programs" class="btn btn-secondary">View Our Programs</a>
+                    </div>
+                    <div class="welcome-image">
+                        <img src="https://placehold.co/600x400/C8E6C9/333?text=Iqra+Academy+Classroom" alt="Iqra Academy students learning">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <main>
+        <section id="about" class="welcome-section">
+            <div class="container">
+                <h2 style="color: var(--form-header-color);">OUR MISSION & VISION</h2>
+                <p class="subtitle">
+                    Iqra Academy is committed to providing holistic education that fosters intellectual growth, ethical grounding, and leadership skills in every student.
+                </p>
+
+                <div class="welcome-content">
+                    <div class="welcome-text">
+                        <h3>Our Philosophy</h3>
+                        <p>We believe in nurturing tomorrow's leaders by focusing on academic excellence supported by strong moral values. Our curriculum is designed to encourage critical thinking, creativity, and a lifelong passion for knowledge. Join a community where your child's potential is fully realized.</p>
+                        
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> CBSE/State Board Affiliated Curriculum</li>
+                            <li><i class="fas fa-check-circle"></i> Highly Qualified & Dedicated Faculty</li>
+                            <li><i class="fas fa-check-circle"></i> Comprehensive Islamic and Moral Studies</li>
+                            <li><i class="fas fa-check-circle"></i> Focus on Holistic Development (Physical, Intellectual, and Spiritual)</li>
+                        </ul>
+                    </div>
+                    <div class="welcome-image">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1950&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Students in a class setting">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        </main>
+    
+    <script></script> 
+</body>
+</html>
+2. Programs Page (programs.html)
+This page outlines the different academic offerings of your school.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programs | Iqra Academy</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="form-styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    
+    <style>
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+            text-align: center;
+        }
+        .program-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        .program-card:hover {
+            transform: translateY(-5px);
+        }
+        .program-card i {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+        .program-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://alarafmission.org/assets/images/logo.png" alt="Iqra Academy Logo"> Iqra Academy
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="programs.html" class="active">Our Programs</a></li> <li><a href="admissions.html">Admissions</a></li> 
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="programs" class="welcome-section">
+            <div class="container">
+                <h2>OUR ACADEMIC PROGRAMS</h2>
+                <p class="subtitle">
+                    We offer a balanced curriculum across several key stages to ensure comprehensive development.
+                </p>
+
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <i class="fas fa-school"></i>
+                        <h3>Primary School (V - VIII)</h3>
+                        <p>Focuses on core subjects, moral education, building strong foundations in literacy, numeracy, and scientific temperament.</p>
+                    </div>
+                    <div class="program-card">
+                        <i class="fas fa-flask"></i>
+                        <h3>Secondary School (IX - X)</h3>
+                        <p>Preparation for Board Examinations (CBSE/State Board). Specialized guidance in Science, Mathematics, and Languages.</p>
+                    </div>
+                    <div class="program-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Higher Secondary (XI - XII)</h3>
+                        <p>Specialized streams (Science/Arts/Commerce) with career counseling and entrance exam preparation support.</p>
+                    </div>
+                    <div class="program-card">
+                        <i class="fas fa-mosque"></i>
+                        <h3>Islamic Studies</h3>
+                        <p>Integrated Hifz and Islamic values program taught alongside the core academic curriculum for ethical grounding.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script></script> 
+</body>
+</html>
+3. Gallery Page (gallery.html)
+This page provides a visual showcase of the school campus and activities.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Iqra Academy</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="form-styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            padding: 40px 0;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 250px; /* Fixed height for uniformity */
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        @media (max-width: 768px) {
+             .gallery-grid {
+                 gap: 10px;
+             }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://alarafmission.org/assets/images/logo.png" alt="Iqra Academy Logo"> Iqra Academy
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="programs.html">Our Programs</a></li>
+                    <li><a href="admissions.html">Admissions</a></li> 
+                    <li><a href="gallery.html" class="active">Gallery</a></li> <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="gallery" class="welcome-section">
+            <div class="container">
+                <h2>SCHOOL GALLERY</h2>
+                <p class="subtitle">
+                    A glimpse into the vibrant life and facilities at Iqra Academy.
+                </p>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598289431872-5d46654e83f5?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Classroom"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1541339907198-e0875661f7be?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Campus View"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Library"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1577896851218-197177894a82?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sports"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1606775797371-d6ef11d1be1d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Science Lab"></div>
+                    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1563290610-c1e113a7c667?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Activity"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script></script> 
+</body>
+</html>
+4. Contact Page (contact.html)
+This page provides key contact information and a map location.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Iqra Academy</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="form-styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            padding: 40px 0;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .contact-info {
+            padding: 20px;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-right: 15px;
+            padding-top: 5px;
+        }
+        .info-item h3 {
+            font-size: 1.2rem;
+            margin: 0 0 5px 0;
+        }
+        .contact-map iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+            border-radius: 0 10px 10px 0;
+            display: block;
+        }
+        @media (max-width: 900px) {
+             .contact-grid {
+                 grid-template-columns: 1fr;
+             }
+             .contact-map iframe {
+                 height: 300px;
+                 border-radius: 0 0 10px 10px;
+             }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://alarafmission.org/assets/images/logo.png" alt="Iqra Academy Logo"> Iqra Academy
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="programs.html">Our Programs</a></li>
+                    <li><a href="admissions.html">Admissions</a></li> 
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li> </ul>
+            </nav>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact" class="welcome-section">
+            <div class="container">
+                <h2>CONTACT US</h2>
+                <p class="subtitle">
+                    We are happy to answer any questions you may have about admission or our programs.
+                </p>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>School Address</h3>
+                                <p>123 Academy Road, New Town,<br> Kolkata, West Bengal 700135, India</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h3>Call Admissions</h3>
+                                <p>+91 98765 43210 (Principal's Office)<br> +91 99887 76655 (Admissions Cell)</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email Us</h3>
+                                <p>admissions@iqraacademy.org<br> info@iqraacademy.org</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Office Hours</h3>
+                                <p>Monday - Friday: 9:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.6226176523963!2d88.47169227549646!3d22.555896433293838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0279e2c6d7a747%3A0x8b394e1e8b2c4d63!2sNew%20Town%20School!5e0!3m2!1sen!2sin!4v1690020000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script></script> 
+
+        
+</body>
+</html>

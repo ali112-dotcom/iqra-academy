@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iqra Academy | Admissions & Registration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="index-style.css"> 
+    <link rel="stylesheet" href="form-styles.css"> 
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="https://i.ibb.co/ynMKm8nN/LOGO-ORI-02-01.png" alt="Iqra Academy Logo"> Iqra Academy
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li><a href="programs.html">Our Programs</a></li>
+                    <li><a href="admissions.html" class="active">Admissions</a></li> <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Great Choice Enroll Now</h1>
+                <p>A nurturing and fun environment for your child to play, learn, and grow.</p>
+                <a href="#registration" class="btn btn-primary">Apply Now</a>
+            </div>
+        </section>
+    </main>
+
+    <main>
+        <section id="registration" class="registration-form-section">
+            <div class="container form-container">
+                <div class="form-intro">
+                    <h1>ADMISSION APPLICATION FORM</h1>
+                    <h2>For Admission to Class : V - XII</h2>
+                    <p>Fill up the online form to enroll in our system. All fields marked with (*) are required.</p>
+                    <div id="form-status" class="hidden"></div> </div>
+
+                <form id="admissionForm" class="registration-form">
+                    
+                    <fieldset>
+                        <legend>Student Details</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="class">Class *</label>
+                                <select id="class" name="Class" required>
+                                    <option value="">--Select Class--</option>
+                                    <option value="v">V</option>
+                                    <option value="vi">VI</option>
+                                    <option value="vii">VII</option>
+                                    <option value="viii">VIII</option>
+                                    <option value="ix">IX</option>
+                                    <option value="x">X</option>
+                                    <option value="xi">XI</option>
+                                    <option value="xii">XII</option>
+                                </select>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="Email" placeholder="e.g., parent@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group third-width">
+                                <label for="student_name">Name of the Student *</label>
+                                <input type="text" id="student_name" name="Student_Name" placeholder="Full Name (as per documents)" required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="aadhaar_no">Aadhaar No (Student) *</label>
+                                <input type="tel" id="aadhaar_no" name="Student_Aadhaar_No" pattern="[0-9]{12}" minlength="12" maxlength="12" placeholder="12-digit Aadhaar Number" required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="dob">Date of Birth: *</label>
+                                <input type="date" id="dob" name="DOB" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="sex">Sex: *</label>
+                                <select id="sex" name="Sex" required>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="nationality">Nationality: *</label>
+                                <input type="text" id="nationality" name="Nationality" placeholder="e.g., Indian" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="religion">Religion: *</label>
+                                <input type="text" id="religion" name="Religion" placeholder="e.g., Islam, Hinduism" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label>Category: *</label>
+                                <div class="radio-group">
+                                    <input type="radio" id="general" name="Cast" value="General" required> <label for="general">General</label>
+                                    <input type="radio" id="obc" name="Cast" value="OBC"> <label for="obc">OBC</label>
+                                    <input type="radio" id="sc" name="Cast" value="SC"> <label for="sc">SC</label>
+                                    <input type="radio" id="st" name="Cast" value="ST"> <label for="st">ST</label>
+                                    <input type="radio" id="ph" name="Cast" value="Ph"> <label for="ph">Ph</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="present_institution">Name of the Present Institution</label>
+                                <input type="text" id="present_institution" name="Present_Institution" placeholder="Name of previous school/college">
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="address">Current Residential Address (City/Town)</label>
+                                <input type="text" id="address" name="Current_City" placeholder="City/Town">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Parent's Details</legend>
+
+                        <h4>Father's Details</h4>
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="father_name">Father's Name *</label>
+                                <input type="text" id="father_name" name="Father_Name" placeholder="Father's Full Name" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="father_aadhaar">Aadhaar No (Father) *</label>
+                                <input type="tel" id="father_aadhaar" name="Father_Aadhaar_No" pattern="[0-9]{12}" minlength="12" maxlength="12" placeholder="Father's 12-digit Aadhaar Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group third-width">
+                                <label for="father_qualification">Qualification *</label>
+                                <input type="text" id="father_qualification" name="Father_Qualification" placeholder="e.g., B.Sc., M.A." required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="father_occupation">Occupation *</label>
+                                <input type="text" id="father_occupation" name="Father_Occupation" placeholder="e.g., Engineer, Business, Farmer" required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="father_income">Annual Income (Rs.) *</label>
+                                <input type="number" id="father_income" name="Father_Annual_Income" placeholder="Annual income (Rs.)" required>
+                            </div>
+                        </div>
+
+                        <h4>Mother's Details</h4>
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="mother_name">Mother's Name *</label>
+                                <input type="text" id="mother_name" name="Mother_Name" placeholder="Mother's Full Name" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="mother_aadhaar">Aadhaar No (Mother) *</label>
+                                <input type="tel" id="mother_aadhaar" name="Mother_Aadhaar_No" pattern="[0-9]{12}" minlength="12" maxlength="12" placeholder="Mother's 12-digit Aadhaar Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group third-width">
+                                <label for="mother_qualification">Qualification *</label>
+                                <input type="text" id="mother_qualification" name="Mother_Qualification" placeholder="e.g., H.S., B.A." required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="mother_occupation">Occupation *</label>
+                                <input type="text" id="mother_occupation" name="Mother_Occupation" placeholder="e.g., Homemaker, Teacher" required>
+                            </div>
+                            <div class="form-group third-width">
+                                <label for="mother_income">Annual Income (Rs.) *</label>
+                                <input type="number" id="mother_income" name="Mother_Annual_Income" placeholder="Annual income (Rs.)" required>
+                            </div>
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Guardian Details (If Parents are Unavailable)</legend>
+                        <p class="small-note">(Fill only if father/mother is deceased or otherwise incapacitated.)</p>
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="guardian_name">Guardian's Name</label>
+                                <input type="text" id="guardian_name" name="Guardian_Name" placeholder="Guardian's Full Name">
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="guardian_aadhaar">Aadhaar No (Guardian)</label>
+                                <input type="tel" id="guardian_aadhaar" name="Guardian_Aadhaar_No" pattern="[0-9]{12}" minlength="12" maxlength="12" placeholder="Guardian's 12-digit Aadhaar Number">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="guardian_qualification">Qualification</label>
+                                <input type="text" id="guardian_qualification" name="Guardian_Qualification" placeholder="Qualification">
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="guardian_occupation">Occupation</label>
+                                <input type="text" id="guardian_occupation" name="Guardian_Occupation" placeholder="Occupation">
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="guardian_income">Annual Income (Rs.)</label>
+                                <input type="number" id="guardian_income" name="Guardian_Annual_Income" placeholder="Annual income (Rs.)">
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="guardian_relationship">Relationship</label>
+                                <input type="text" id="guardian_relationship" name="Guardian_Relationship" placeholder="e.g., Uncle">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Contact & Address Details</legend>
+
+                        <h4>Permanent Address</h4>
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="p_address_vill">Village/Town *</label>
+                                <input type="text" id="p_address_vill" name="P_Address_Vill" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="p_address_po">P.O. (Post Office) *</label>
+                                <input type="text" id="p_address_po" name="P_Address_PO" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="p_address_ps">P.S. (Police Station) *</label>
+                                <input type="text" id="p_address_ps" name="P_Address_PS" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="p_address_dist">District *</label>
+                                <input type="text" id="p_address_dist" name="P_Address_Dist" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="p_address_state">State *</label>
+                                <input type="text" id="p_address_state" name="P_Address_State" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="p_address_pin">PIN Code *</label>
+                                <input type="tel" id="p_address_pin" name="P_Address_PIN" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="p_address_mob">Mobile No. (Parent/Guardian) *</label>
+                                <input type="tel" id="p_address_mob" name="Mobile_No" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
+                            </div>
+                        </div>
+
+
+                        <h4>Address for Correspondence</h4>
+                        <p class="small-note-inline">
+                            <input type="checkbox" id="same_as_permanent" onclick="copyPermanentAddress()">
+                            <label for="same_as_permanent">Same as Permanent Address</label>
+                        </p>
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="c_address_vill">Village/Town *</label>
+                                <input type="text" id="c_address_vill" name="C_Address_Vill" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="c_address_po">P.O. (Post Office) *</label>
+                                <input type="text" id="c_address_po" name="C_Address_PO" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="c_address_ps">P.S. (Police Station) *</label>
+                                <input type="text" id="c_address_ps" name="C_Address_PS" required>
+                            </div>  
+                            <div class="form-group quarter-width">
+                                <label for="c_address_dist">District *</label>
+                                <input type="text" id="c_address_dist" name="C_Address_Dist" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group quarter-width">
+                                <label for="c_address_state">State *</label>
+                                <input type="text" id="c_address_state" name="C_Address_State" required>
+                            </div>
+                            <div class="form-group quarter-width">
+                                <label for="c_address_pin">PIN Code *</label>
+                                <input type="tel" id="c_address_pin" name="C_Address_PIN" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="c_address_mob">Mobile No. (Correspondence) *</label>
+                                <input type="tel" id="c_address_mob" name="C_Mobile_No" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-row submit-row">
+                        <button type="submit" id="submit-button" class="next-button">SUBMIT APPLICATION</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section id="acknowledgment-section" class="acknowledgment-slip-section hidden">
+            <div class="container ack-container">
+                <div class="ack-header">
+                    <img src="https://alarafmission.org/assets/images/logo.png" alt="Iqra Academy Logo" class="ack-logo">
+                    <h1>Iqra Academy</h1>
+                    <h2>Provisional Admission Application Acknowledgment Slip</h2>
+                </div>
+                <div class="ack-content">
+                    <p class="ack-date">Date & Time of Submission: <span id="ack-timestamp"></span></p>
+                    <p class="ack-ref">Reference ID: <span id="ack-reference-id"></span></p>
+                    
+                    <hr>
+                    
+                    <h3>Applicant Details Summary</h3>
+                    <div class="summary-details">
+                        <p><strong>Student Name:</strong> <span id="ack-student-name"></span></p>
+                        <p><strong>Applying for Class:</strong> <span id="ack-class"></span></p>
+                        <p><strong>Parent Mobile:</strong> <span id="ack-mobile"></span></p>
+                        <p><strong>Parent Email:</strong> <span id="ack-email"></span></p>
+                    </div>
+
+                    <hr>
+                    
+                    <h3>Next Steps & Instructions</h3>
+                    <ol>
+                        <li>This acknowledgment confirms your online application submission.</li>
+                        <li>Please **print this slip** and keep it for future reference.</li>
+                        <li>You will be contacted by the school administration within 3-5 working days regarding the **entrance test date** and **document verification**.</li>
+                        <li>Bring a copy of this slip and all original supporting documents (Aadhaar, DOB, Previous Marksheet) to the school office as instructed.</li>
+                    </ol>
+                </div>
+                
+                <div class="ack-footer">
+                    <p>For official use only. This is not a confirmation of final admission.</p>
+                </div>
+
+                <div class="ack-actions no-print">
+                    <button id="print-ack-button" class="btn-primary">
+                        <i class="fas fa-print"></i> Print / Save as PDF
+                    </button>
+                    <a href="index.html" class="btn-secondary">
+                        <i class="fas fa-home"></i> Go to Homepage
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <script>
+        // Copy address logic
+        function copyPermanentAddress() {
+            const isChecked = document.getElementById('same_as_permanent').checked;
+            const fields = ['vill', 'po', 'ps', 'dist', 'state', 'pin', 'mob'];
+
+            fields.forEach(field => {
+                const permanent = document.getElementById(`p_address_${field}`);
+                const correspondence = document.getElementById(`c_address_${field}`);
+
+                if (isChecked) {
+                    correspondence.value = permanent.value;
+                    correspondence.readOnly = true;
+                    correspondence.style.backgroundColor = '#f0f0f0';
+                    // We don't change 'required' status, as it's typically required regardless.
+                } else {
+                    correspondence.value = '';
+                    correspondence.readOnly = false;
+                    correspondence.style.backgroundColor = '#fff';
+                }
+            });
+        }
+        
+        // Mobile Toggle (from previous steps)
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+            // Close nav when clicking a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navLinks.classList.contains('active')) {
+                        navLinks.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // NOTE: The Google Sheets submission script will go here.
+        // It is provided in Section 3.
+        // --- Google Sheets Submission Script ---
+        const form = document.getElementById('admissionForm');
+        const submitButton = document.getElementById('submit-button');
+        const statusDiv = document.getElementById('form-status');
+        
+        // *** PASTE YOUR GOOGLE APP SCRIPT WEB APP URL HERE ***
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwgABRs_93wb4R7V9MQQfZnRsMtpgDoS4pXfGQb78QrathJ1J0GKa45hqP_NIaG1r0snw/exec'; 
+        // ******************************************************
+        
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault(); // Stop the default form submission
+
+            if (!form.checkValidity()) {
+                // If form is invalid, let the browser show error messages
+                return;
+            }
+
+            // Disable button and show loading status
+            submitButton.disabled = true;
+            submitButton.textContent = 'Submitting...';
+            statusDiv.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Please wait, sending application...';
+            statusDiv.className = 'form-message loading';
+
+            // Convert form data to URLSearchParams object
+            const formData = new FormData(form);
+            const params = new URLSearchParams(formData);
+
+            try {
+                const response = await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    body: params
+                });
+
+                const result = await response.json();
+
+                if (result.result === 'success') {
+                    statusDiv.innerHTML = '✅ **Success!** Your application has been submitted successfully.';
+                    statusDiv.className = 'form-message success';
+                    form.reset(); // Clear the form after successful submission
+                } else {
+                    throw new Error(result.message || 'Unknown error occurred.');
+                }
+            } catch (error) {
+                console.error('Submission Error:', error);
+                statusDiv.innerHTML = '❌ **Error!** There was a problem submitting your form. Please try again.';
+                statusDiv.className = 'form-message error';
+            } finally {
+                submitButton.disabled = false;
+                submitButton.textContent = 'SUBMIT APPLICATION';
+            }
+        });
+        // --- End Google Sheets Submission Script ---
+    </script>
+</body>
+</html>
